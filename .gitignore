@@ -1,0 +1,35 @@
+# Local configuration and credentials
+**/appsettings.Development.json
+**/appsettings.*.local.json
+**/.env
+**/.env.*
+!**/.env.example
+**/secrets.json
+**/local.settings.json
+**/local.properties
+
+# Build output and dependencies
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+**/build/
+**/.dart_tool/
+**/.pub-cache/
+**/coverage/
+
+# IDE and machine-specific files
+.vs/
+.claude/
+**/.idea/
+**/*.user
+**/*.suo
+**/*.iml
+
+# Unrelated workspace folders
+/athar/
+/cedar-haul-ads/
+/generator_mobile/
+GeneratorManagement.API/wwwroot/avatars/
+
+design/

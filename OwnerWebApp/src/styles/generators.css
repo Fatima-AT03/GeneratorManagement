@@ -1,0 +1,250 @@
+.generators-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.generator-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-surface);
+  box-sizing: border-box;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.generator-card:hover {
+  border-color: var(--input-border-hover);
+  box-shadow: var(--shadow-card);
+}
+
+.generator-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.generator-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.generator-card h3 {
+  margin: 0 0 6px;
+  color: var(--text-heading);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.generator-meta {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.generator-specs {
+  margin: 2px 0 0;
+  color: var(--text-faint);
+  font-size: 12px;
+}
+
+.generator-capacity {
+  margin-top: 16px;
+  padding-top: 15px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.generator-capacity-foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 8px;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.generator-snapshot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 16px 0;
+  padding-top: 15px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.generator-snapshot div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.generator-snapshot span {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.generator-snapshot strong {
+  color: var(--text-heading);
+  font-size: 16px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.generator-snapshot small {
+  color: var(--text-faint);
+  font-size: 12px;
+}
+
+.generator-card .building-card-actions {
+  margin-top: auto;
+}
+
+.op-status-Running,
+.oil-Good {
+  background: var(--success-bg);
+  color: var(--success-text);
+}
+
+.op-status-Standby {
+  background: var(--role-badge-bg);
+  color: var(--role-badge-text);
+}
+
+.op-status-Maintenance,
+.oil-Low {
+  background: var(--accent-soft-bg);
+  color: var(--accent-soft-text);
+}
+
+.op-status-OutOfService,
+.oil-ChangeDue {
+  background: var(--danger-soft-bg);
+  color: var(--danger);
+}
+
+.generator-back {
+  margin: 0 0 10px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.generator-back:hover {
+  color: var(--accent-soft-text);
+}
+
+.generator-title {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.generator-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.summary-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 18px 20px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-surface);
+  box-sizing: border-box;
+}
+
+.summary-tile-label {
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.summary-tile-value {
+  color: var(--text-heading);
+  font-size: 20px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.summary-tile-note {
+  color: var(--text-faint);
+  font-size: 12px;
+}
+
+.generator-tab-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.generator-tab-toolbar .primary-button {
+  margin-inline-start: auto;
+}
+
+.fuel-totals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+
+.fuel-totals div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.fuel-totals span {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.fuel-totals strong {
+  color: var(--text-heading);
+  font-size: 16px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.numeric-cell {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.log-notes {
+  max-width: 320px;
+  color: var(--text-muted);
+}
+
+@media (max-width: 800px) {
+  .generators-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .generator-tab-toolbar .primary-button {
+    margin-inline-start: 0;
+  }
+}

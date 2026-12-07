@@ -1,0 +1,135 @@
+.billing-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.billing-period-filter {
+  max-width: 180px;
+}
+
+.invoice-row {
+  cursor: pointer;
+}
+
+.invoice-link {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--text-heading);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: start;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.invoice-link:hover {
+  color: var(--accent-soft-text);
+}
+
+.invoice-period {
+  white-space: nowrap;
+}
+
+.invoice-status-Paid {
+  background: var(--success-bg);
+  color: var(--success-text);
+}
+
+.invoice-status-PartiallyPaid {
+  background: var(--role-badge-bg);
+  color: var(--role-badge-text);
+}
+
+.invoice-status-Unpaid {
+  background: var(--accent-soft-bg);
+  color: var(--accent-soft-text);
+}
+
+.invoice-status-Void {
+  background: var(--inactive-bg);
+  color: var(--text-faint);
+}
+
+.billing-overdue {
+  color: var(--danger);
+  font-weight: 700;
+}
+
+.billing-tooltip-wrap {
+  display: inline-flex;
+}
+
+.billing-tooltip-wrap:has(:disabled) {
+  cursor: not-allowed;
+}
+
+.billing-tooltip-wrap .secondary-button:disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.billing-section-title {
+  margin: 0;
+  color: var(--text-heading);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.invoice-notes {
+  margin: -8px 0 24px;
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.5;
+  white-space: pre-line;
+}
+
+.billing-form-hint {
+  margin: -6px 0 15px;
+}
+
+@media (max-width: 800px) {
+  .billing-period-filter {
+    max-width: 100%;
+  }
+}
+
+.billing-unbillable {
+  margin: -6px 0 20px;
+  padding: 12px 14px;
+  border: 1px solid var(--accent-border);
+  border-radius: 8px;
+  background: var(--accent-soft-bg);
+}
+
+.billing-unbillable-title {
+  margin: 0 0 8px;
+  color: var(--accent-soft-text);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.billing-unbillable ul {
+  max-height: 180px;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.billing-unbillable li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 0;
+  color: var(--text-primary);
+  font-size: 13px;
+}
+
+.billing-unbillable small {
+  color: var(--text-muted);
+  white-space: nowrap;
+}

@@ -1,0 +1,316 @@
+/* Tabs on the left, generator/status filters on the right, sharing one baseline. */
+.maintenance-toolbar {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.maintenance-toolbar .view-tabs {
+  flex: 1 1 auto;
+  margin-bottom: 0;
+}
+
+.maintenance-filters {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 10px;
+}
+
+.maintenance-filters select {
+  height: 36px;
+  min-width: 150px;
+  padding: 0 10px;
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+  outline: none;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.maintenance-filters select:hover {
+  border-color: var(--input-border-hover);
+}
+
+.maintenance-filters select:focus {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-focus);
+}
+
+.maintenance-toolbar + * {
+  margin-top: 18px;
+}
+
+/* Six tiles rather than the four a generator detail shows. */
+.maintenance-kpis {
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+}
+
+.kpi-danger {
+  color: var(--danger);
+}
+
+.kpi-warn {
+  color: var(--accent-soft-text);
+}
+
+.maintenance-generator-cell {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* A second line under a table cell's main value. */
+.cell-note {
+  display: block;
+  margin-top: 2px;
+  color: var(--text-faint);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.row-muted td {
+  opacity: 0.6;
+}
+
+.action-count {
+  margin-inline-start: 3px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* -------------------------------------------------------------- badges */
+
+.due-Ok {
+  background: var(--success-bg);
+  color: var(--success-text);
+}
+
+.due-DueSoon,
+.severity-Warning,
+.fault-Acknowledged {
+  background: var(--accent-soft-bg);
+  color: var(--accent-soft-text);
+}
+
+.due-Overdue,
+.severity-Shutdown,
+.fault-Open {
+  background: var(--danger-soft-bg);
+  color: var(--danger);
+}
+
+.severity-Alarm {
+  background: var(--accent-soft-bg);
+  color: var(--accent-strong);
+}
+
+.fault-Resolved,
+.job-Completed {
+  background: var(--success-bg);
+  color: var(--success-text);
+}
+
+.job-Scheduled {
+  background: var(--role-badge-bg);
+  color: var(--role-badge-text);
+}
+
+.job-InProgress {
+  background: var(--accent-soft-bg);
+  color: var(--accent-soft-text);
+}
+
+.job-Cancelled {
+  background: var(--inactive-bg);
+  color: var(--text-muted);
+}
+
+/* -------------------------------------------------- parts editor (modal) */
+
+.parts-editor {
+  margin-bottom: 16px;
+  padding: 14px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  background: var(--bg-muted);
+}
+
+.parts-editor-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.parts-editor-head label {
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.parts-editor .secondary-button.small {
+  height: 30px;
+  padding: 0 12px;
+  font-size: 12px;
+}
+
+.parts-editor .form-hint {
+  margin: 0;
+}
+
+/* category · name · qty · unit cost · remove */
+.part-row {
+  display: grid;
+  grid-template-columns: 110px 1fr 80px 100px 32px;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.part-row select,
+.part-row input {
+  height: 34px;
+  min-width: 0;
+  padding: 0 9px;
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+  outline: none;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.part-row select:focus,
+.part-row input:focus {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-focus);
+}
+
+.parts-total {
+  margin: 10px 0 0;
+  color: var(--text-heading);
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+}
+
+/* ------------------------------------------------------------- documents */
+
+.document-upload {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.document-upload select {
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+  outline: none;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* A <label> wrapping a hidden file input, styled as a button. */
+.file-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 38px;
+  padding: 0 16px;
+  cursor: pointer;
+}
+
+.document-list {
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.document-list li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 4px 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.document-list a {
+  color: var(--text-heading);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.document-list a:hover {
+  color: var(--accent-soft-text);
+  text-decoration: underline;
+}
+
+.document-list .icon-action {
+  grid-row: span 2;
+}
+
+.document-meta {
+  color: var(--text-faint);
+  font-size: 12px;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.checkbox-row input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+@media (max-width: 800px) {
+  .maintenance-toolbar {
+    align-items: stretch;
+  }
+
+  .maintenance-filters {
+    padding-bottom: 0;
+  }
+
+  .maintenance-filters select {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .part-row {
+    grid-template-columns: 1fr 1fr 32px;
+  }
+
+  .part-row input[type="text"] {
+    grid-column: span 2;
+  }
+}

@@ -1,0 +1,85 @@
+:root {
+  --bg-page: #fbfcfe;
+  --bg-page-alt: #f8f9fc;
+  --bg-surface: #ffffff;
+  --bg-muted: #f4f6fa;
+  --bg-hover: #f8f9fc;
+
+  --text-primary: #172033;
+  --text-heading: #26354d;
+  --text-secondary: #53627a;
+  --text-muted: #78859a;
+  --text-faint: #8190a5;
+
+  --border: #e4e9f2;
+  --border-subtle: #eef1f6;
+  --input-border: #d9e0ea;
+  --input-border-hover: #c7d0dc;
+
+  --accent: #f5a623;
+  --accent-hover: #e99a16;
+  --accent-soft-bg: #fff7e8;
+  --accent-soft-text: #d88a08;
+  --accent-strong: #e89a13;
+  --accent-border: #ffe1a8;
+
+  --danger: #e5534b;
+  --danger-hover: #cf463f;
+  --danger-soft-bg: #fff4f2;
+  --danger-border: #f7c9c5;
+
+  --success-bg: #e9f7ee;
+  --success-text: #2c9a57;
+  --inactive-bg: #f1f2f5;
+
+  --login-gradient-end: #f5f8ff;
+  --role-badge-bg: #eef1fb;
+  --role-badge-text: #4a5aab;
+
+  --shadow-card: 0 8px 25px rgba(23, 32, 51, 0.06);
+  --shadow-modal: 0 20px 40px rgba(23, 32, 51, 0.18);
+  --shadow-focus: 0 0 0 3px rgba(245, 166, 35, 0.1);
+}
+
+:root[data-theme="dark"] {
+  --bg-page: #11151f;
+  --bg-page-alt: #11151f;
+  --bg-surface: #171d2b;
+  --bg-muted: #1d2433;
+  --bg-hover: #1d2433;
+
+  --text-primary: #e7ecf5;
+  --text-heading: #e7ecf5;
+  --text-secondary: #b7c1d1;
+  --text-muted: #94a3b8;
+  --text-faint: #6b7788;
+
+  --border: #262e3f;
+  --border-subtle: #232b3d;
+  --input-border: #2e374a;
+  --input-border-hover: #3a4457;
+
+  --accent: #f5a623;
+  --accent-hover: #e99a16;
+  --accent-soft-bg: #2a2413;
+  --accent-soft-text: #f0a86a;
+  --accent-strong: #f0a020;
+  --accent-border: #4a3a1a;
+
+  --danger: #e5534b;
+  --danger-hover: #d1665f;
+  --danger-soft-bg: #3a1f1c;
+  --danger-border: #5a3330;
+
+  --success-bg: #16301f;
+  --success-text: #4ade80;
+  --inactive-bg: #232b3d;
+
+  --login-gradient-end: #131a2b;
+  --role-badge-bg: #232a44;
+  --role-badge-text: #9aa8f0;
+
+  --shadow-card: 0 8px 25px rgba(0, 0, 0, 0.3);
+  --shadow-modal: 0 20px 40px rgba(0, 0, 0, 0.45);
+  --shadow-focus: 0 0 0 3px rgba(245, 166, 35, 0.18);
+}

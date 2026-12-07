@@ -1,0 +1,230 @@
+.reports-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* ---------------------------------------------------------------- filters */
+
+.reports-filters {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  margin: 0 -40px 24px;
+  padding: 12px 40px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-page-alt);
+}
+
+.reports-presets {
+  display: inline-flex;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-muted);
+}
+
+.reports-presets button {
+  height: 32px;
+  padding: 0 12px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.reports-presets button.active {
+  background: var(--bg-surface);
+  color: var(--text-heading);
+  box-shadow: 0 1px 3px rgba(23, 32, 51, 0.08);
+}
+
+.reports-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.reports-field span {
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.reports-field input,
+.reports-field select {
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 14px;
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] .reports-field input,
+:root[data-theme="dark"] .reports-field select {
+  color-scheme: dark;
+}
+
+.reports-field input:focus,
+.reports-field select:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: var(--shadow-focus);
+}
+
+/* --------------------------------------------------------------- sections */
+
+.reports-body {
+  transition: opacity 0.2s ease;
+}
+
+.reports-body.is-refreshing {
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.reports-section {
+  margin-bottom: 12px;
+}
+
+.reports-section-title {
+  margin: 0 0 12px;
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.reports-empty {
+  padding: 24px 12px;
+  color: var(--text-muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+/* ----------------------------------------------------------------- tables */
+
+.reports-table-wrap {
+  margin: 0 -20px -20px;
+  overflow-x: auto;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.reports-table thead th,
+.reports-table tbody td {
+  padding: 10px 20px;
+  white-space: nowrap;
+}
+
+.reports-table tbody td {
+  font-size: 13px;
+}
+
+.reports-table .numeric {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.reports-table tr.is-clickable {
+  cursor: pointer;
+}
+
+.reports-table tr.is-clickable:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.reports-overdue {
+  color: var(--danger);
+  font-weight: 700;
+}
+
+.reports-inline-badge {
+  margin-inline-start: 8px;
+}
+
+.reports-page .secondary-button.small {
+  height: 30px;
+  padding: 0 12px;
+  font-size: 12px;
+}
+
+/* ------------------------------------------------------------ health flags */
+
+.reports-flags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.reports-flag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 10px;
+  background: var(--accent-soft-bg);
+  color: var(--accent-soft-text);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.reports-flag-HighTemp,
+.reports-flag-OilLow,
+.reports-flag-OpenFaults {
+  background: var(--danger-soft-bg);
+  color: var(--danger);
+}
+
+.reports-flag-ok {
+  background: var(--success-bg);
+  color: var(--success-text);
+}
+
+/* --------------------------------------------------------------- capacity */
+
+.reports-meters {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.reports-meter small {
+  display: block;
+  margin-top: 4px;
+  color: var(--text-faint);
+  font-size: 12px;
+}
+
+.reports-meter.is-inactive {
+  opacity: 0.6;
+}
+
+@media (max-width: 800px) {
+  .reports-filters {
+    position: static;
+    margin: 0 0 20px;
+    padding: 0;
+    border: none;
+    background: transparent;
+  }
+
+  .reports-field {
+    flex: 1 1 140px;
+  }
+}
